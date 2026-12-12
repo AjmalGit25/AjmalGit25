@@ -244,7 +244,7 @@ flowchart TD
 
 ## Highlights
 <!--* Create DSA explanation videos on YouTube, focusing on clear, step-by-step problem solving -->
-* Solved 285+ DSA problems on LeetCode
+* Solved 300+ DSA problems on LeetCode
 * 300 Days Solving in 2026 on Leetcode
 * Share technical learnings and project updates regularly on LinkedIn
 
