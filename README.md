@@ -85,11 +85,7 @@ const ajmal = {
 
   currentlyLearning: [
     "Data Structures & Algorithms",
-    "Next.js",
-    "TypeScript",
-    "PostgreSQL",
-    "Prisma ORM",
-    "RAG",
+    "RAG Pipeline",
     "VectorDB",
     "AWS"
   ],
