@@ -65,7 +65,7 @@ const ajmal = {
       "Next-Auth"
     ],
     security: ["bcrypt"],
-    api: ["REST API"],
+    api: ["REST API", "LLM API"],
   },
 
   databases: [
