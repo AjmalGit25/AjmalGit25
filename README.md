@@ -66,7 +66,7 @@ const ajmal = {
       "Next-Auth"
     ],
     security: ["bcrypt"],
-    api: ["REST API", "LLM API"],
+    api: ["REST API", "LLM API"]
   },
 
   databases: [
@@ -89,7 +89,6 @@ const ajmal = {
     "TypeScript",
     "PostgreSQL",
     "Prisma ORM",
-    "LLM Models + LLM APIs",
     "RAG",
     "VectorDB",
     "AWS"
