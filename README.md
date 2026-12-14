@@ -42,7 +42,8 @@ const ajmal = {
 
   languages: [
     "C++",
-    "JavaScript"
+    "JavaScript",
+    "Python"
   ],
 
   frontend: {
