@@ -78,9 +78,7 @@ const ajmal = {
     "Git & GitHub",
     "Vercel",
     "Render",
-    "Netlify",
-    "SEO",
-    "Google Search Console",
+    "Netlify"
   ],
 
   currentlyLearning: [
