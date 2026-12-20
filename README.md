@@ -58,11 +58,7 @@ const ajmal = {
     api: ["REST API", "LLM API"]
   },
 
-  databases: [
-    "MongoDB",
-    "MySQL",
-    "PostgreSQL"
-  ],
+  databases: ["MongoDB", "MySQL", "PostgreSQL"],
 
   Cloud & DevOps: [
     "Git & GitHub",
