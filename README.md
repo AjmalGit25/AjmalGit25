@@ -38,33 +38,22 @@ const ajmal = {
   name: "Md Ajmal Hussain",
   pronouns: "He/Him",
 
-  role: "Full-Stack Developer",
+  role: "Full Stack Developer",
 
-  languages: [
-    "C++",
-    "JavaScript",
-    "Python"
-  ],
+  languages: ["C++", "JavaScript", "Python"],
 
   frontend: {
     library: "React",
     frameworks: "Next.js",
 
-    styling: [
-      "Tailwind CSS",
-      "Bootstrap",
-      "Material UI"
-    ],
+    styling: ["Tailwind CSS", "Bootstrap", "Material UI"],
     icons: ["React Icons"],
   },
 
   backend: {
     runtime: "Node.js",
     framework: "Express.js",
-    authentication: [
-      "JWT",
-      "Next-Auth"
-    ],
+    authentication: ["JWT","Next-Auth"],
     security: ["bcrypt"],
     api: ["REST API", "LLM API"]
   },
