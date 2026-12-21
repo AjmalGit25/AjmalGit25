@@ -283,7 +283,7 @@ flowchart TD
 
 <!-- My Portfolio Branding with Link (Photo + Quote) -->
 <p align="center">
-  <a href="https://ajmal-hussain.vercel.app/?ref=github" target="_blank" rel="noopener noreferrer">
+  <a href="https://ajmalhussain.in/?ref=github" target="_blank" rel="noopener noreferrer">
     <img src="https://res.cloudinary.com/dcuziuhqp/image/upload/v1790287399/GitHub_Home_Pic_Blue_kamugc.png" width="100%">
   </a>
   <em>When your code compiles and so does your personality 🌟</em>
