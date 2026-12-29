@@ -294,9 +294,6 @@ flowchart TD
 <!-- - Gradient Line -->
 <img src="./assets/divider-blue.svg" width="100%">
 
-> ✨ *“Ctrl + S, but make it sanskaari.”*  
-> — with love from 🇮🇳 <img src="https://cultofthepartyparrot.com/flags/hd/indiaparrot.gif" width="30" height="30"/>
-
 <p>
   <img width="100%" alt="Footer"
     src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:06B6D4,20:0284C7,50:2563EB,80:1D4ED8,100:020617"/>
