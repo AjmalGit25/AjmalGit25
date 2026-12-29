@@ -107,9 +107,11 @@ flowchart TD
     ME(("🧑‍💻 MD AJMAL HUSSAIN"))
 
     ME --> CW["🚀 Currently Working On"]
-    CW --> CW1["ZoomFire 🔥"]
+    CW --> CW1["Zevia"]
     CW --> CW2["LLM APIs + RAG"]
     CW --> CW3["AWS EC2 Server"]
+    CW --> CW4["ETMS"]
+    CW --> CW4["Betaha"]
     CW --> CW4["Project LOOP"]
 
     ME --> EX["🏆 Expert In"]
